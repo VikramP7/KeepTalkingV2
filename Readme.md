@@ -2,15 +2,12 @@
 
 # Keep Talking and No One Explodes Inspired - Fake Bomb PCB Design
 
-## Purpose Overview
+## Project Overview
 -   A fun project to learn a STM32 microcontrollers and RTOSs
 -   A great prank ffriends 
 -   A fun game to play with friends
 
-## TODO:
-
-
-## Overview:
+## Keep Talking V2 PCB:
 ### <a href="#difusal-modules-details" style="color:inherit">Difusal Modules:</a>
 -   Wires
 -   Red Button
@@ -57,7 +54,7 @@
 -   Press the correct buttons in to fill a bar indicator led
 
 ### Capacitive Simon Slider
--   An 4 coloured through-hole LED will indidicate which dirrection the slider should be slid and in what order to difuse the module.
+-   A 4 coloured through-hole LED will indidicate which dirrection the slider should be slid and in what order to difuse the module.
 -   Slider will use the [AT42QT2120-MMHR](https://www.digikey.ca/en/products/detail/microchip-technology/AT42QT2120-MMHR/3678733) chip for Self-Capacitance sensing 
 -   Altiums library for making capacitive footprints find at `C:\Users\Public\Documents\Altium\AD25\Library\QTouch`
 
@@ -77,7 +74,7 @@
     - Using 162 ohm resisistors each segment should draw 5.5mA
     - Total current draw of up to 8*5.5=44mA
     - Only one digit will ever be on at one time
--   Seven segment driver [SN74LS247DR](https://www.digikey.ca/en/products/detail/texas-instruments/SN74LS247DR/15904701)
+-   Seven segment driver [SN74LS247DR](https://www.digikey.ca/en/products/detail/texas-instruments/SN74LS247DR/1590470)
     - nBI should be held high
     - nRBI should be held high
     - LT should be held hight
@@ -85,10 +82,10 @@
 ### LED Controller
 -   Using the [IS31FL3235A-QFLS2-TR](https://www.digikey.ca/en/products/detail/lumissil-microsystems/IS31FL3235A-QFLS2-TR/7219609) to control up to 28 LEDS
 -   LED Break Down:
-    - RBG leds for each 5 models (3x5=15)
-    - 4 various colour leds for Capacitive Simon Slider (15+4=19)
-    - 3 for strikes display (19+3=22)
-    - 1 through-hole morse code LED (22+1=23)
+    - RBG leds for each 6 models (3x6=18)
+    - 4 various colour leds for Capacitive Simon Slider (18+4=22)
+    - 3 for strikes display (19+3=25)
+    - 1 through-hole morse code LED (25+1=26)
 -   LED driver uses I2C
 
 ### Buzzer Beeper and Dramatic LEDs Module
